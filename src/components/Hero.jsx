@@ -20,13 +20,29 @@ export default function Hero({ isVisible, scrollToSection }) {
           Je transforme vos idées en applications web innovantes.
         </p>
         <div className="flex justify-center space-x-6">
-          <a href="#" className="text-gray-300 hover:text-purple-400 transition-colors transform hover:scale-110">
+          <a 
+            href="https://github.com/Mouss911" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="text-gray-300 hover:text-purple-400 transition-colors transform hover:scale-110"
+            aria-label="GitHub"
+          >
             <Github className="w-8 h-8" />
           </a>
-          <a href="#" className="text-gray-300 hover:text-purple-400 transition-colors transform hover:scale-110">
+          <a 
+            href="https://www.linkedin.com/in/moussa-diatta-468249182/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="text-gray-300 hover:text-purple-400 transition-colors transform hover:scale-110"
+            aria-label="LinkedIn"
+          >
             <Linkedin className="w-8 h-8" />
           </a>
-          <a href="#" className="text-gray-300 hover:text-purple-400 transition-colors transform hover:scale-110">
+          <a 
+            href="mailto:diattamoussa010@gmail.com" 
+            className="text-gray-300 hover:text-purple-400 transition-colors transform hover:scale-110"
+            aria-label="Email"
+          >
             <Mail className="w-8 h-8" />
           </a>
         </div>
